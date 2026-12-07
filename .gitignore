@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Tests
+.pytest_cache/
+
+# Local data: the note store and the demo/transcript stores
+.bloomindex/
+.demo-store/
+bloomindex-demo/
+*.bak
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

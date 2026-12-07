@@ -1,0 +1,5 @@
+# BloomIndex runtime dependencies: none.
+# The tool imports only the Python standard library (argparse, json, datetime,
+# pathlib, os, re, sys, tempfile, textwrap). pytest is here so the test suite
+# runs from a clean checkout with one install step.
+pytest==9.1.1
